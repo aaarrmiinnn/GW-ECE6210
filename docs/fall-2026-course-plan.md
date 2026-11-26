@@ -57,12 +57,11 @@
 - Interpret posterior probabilities and uncertainty.
 - Main example: classification under measurement noise.
 
-### Lecture 7: Unsupervised learning and clustering
+### Lecture 7: Bias-variance tradeoff
 
-- Define the unsupervised learning setup.
-- Apply K-means to unlabeled measurements.
-- Introduce GMM and EM as optional advanced material.
-- Main example: operating regimes in sensor data.
+- Define bias, variance, and noise.
+- Relate model capacity to underfitting and overfitting.
+- Use validation error to detect high bias or high variance.
 
 ### Lecture 8: Neural networks and backpropagation
 

@@ -18,6 +18,8 @@ A detailed version of the syllabus is available in [`docs/syllabus.md`](docs/syl
 
 The mid-semester project presentation guide is in [`docs/mid-semester-presentation.md`](docs/mid-semester-presentation.md).
 
+The final project guide is in [`docs/final-project.md`](docs/final-project.md).
+
 ### Time in Baku
 
 - August 26 through October 28: 5:30 p.m. to 7:30 p.m.
@@ -56,7 +58,7 @@ The syllabus and course schedule are subject to change. Any change will be annou
 | September 16 | Online | Lecture 4: Classification and logistic regression |
 | September 23 | Online | Lecture 5: Generalization, regularization, and evaluation |
 | September 30 | Online | Lecture 6: Probabilistic classification and uncertainty |
-| October 7 | Online | Lecture 7: Unsupervised learning and clustering |
+| October 7 | Online | Lecture 7: Bias-variance tradeoff |
 | October 14 | Online | Midterm review and [mid-semester project presentations](docs/mid-semester-presentation.md) |
 | October 21 | In person | Midterm examination |
 | October 28 | Online | Lecture 8: Neural networks and backpropagation |
@@ -64,8 +66,9 @@ The syllabus and course schedule are subject to change. Any change will be annou
 | November 11 | Online | Lecture 10: Trees, ensembles, and model comparison |
 | November 18 | Online | Engineering case study and hardware-aware inference |
 | November 25 | No class | Thanksgiving Break |
-| December 2 | Online | Project presentations and final review |
-| December 11 to 17 | In person | Final examination period. Exact date to be assigned. |
+| December 2 | Online | Lecture 11: Neural networks |
+| December 16 | In person | Final examination, 8:30 a.m. Washington, DC time (5:30 p.m. in Baku) |
+| December 18 | Online | [Final project](docs/final-project.md) due at 11:59 p.m. Washington, DC time |
 
 The [GW academic calendar](https://www.gwu.edu/academic-calendar) lists Thanksgiving Break from November 23 through November 28. The last regular day of classes is December 8. December 9 follows a designated Monday schedule and does not include the regular Wednesday meeting.
 

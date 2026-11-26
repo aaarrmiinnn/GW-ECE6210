@@ -80,7 +80,7 @@ The final grade criteria will not be harsher than:
 | September 16 | Online | Lecture 4: Classification and logistic regression |
 | September 23 | Online | Lecture 5: Generalization, regularization, and evaluation |
 | September 30 | Online | Lecture 6: Probabilistic classification and uncertainty |
-| October 7 | Online | Lecture 7: Unsupervised learning and clustering |
+| October 7 | Online | Lecture 7: Bias-variance tradeoff |
 | October 14 | Online | Midterm review and [mid-semester project presentations](mid-semester-presentation.md) |
 | October 21 | In person | Midterm examination |
 | October 28 | Online | Lecture 8: Neural networks and backpropagation |
@@ -88,8 +88,9 @@ The final grade criteria will not be harsher than:
 | November 11 | Online | Lecture 10: Trees, ensembles, and model comparison |
 | November 18 | Online | Engineering case study and hardware-aware inference |
 | November 25 | No class | Thanksgiving Break |
-| December 2 | Online | Project presentations and final review |
-| December 11 to 17 | In person | Final examination period. Exact date to be assigned. |
+| December 2 | Online | Lecture 11: Neural networks |
+| December 16 | In person | Final examination, 8:30 a.m. Washington, DC time (5:30 p.m. in Baku) |
+| December 18 | Online | [Final project](final-project.md) due at 11:59 p.m. Washington, DC time |
 
 The last regular day of classes is December 8. December 9 follows a designated Monday schedule and does not include the regular Wednesday meeting.
 
@@ -109,6 +110,8 @@ The project should include:
 Hardware implementation is optional. It is not required.
 
 Each team gives a mid-semester project presentation. The requirements are in [`mid-semester-presentation.md`](mid-semester-presentation.md).
+
+Each team submits its project through a GitHub repository by December 18: code, report, slides, and a link to a recorded presentation. The requirements are in [`final-project.md`](final-project.md).
 
 ## Textbooks
 
